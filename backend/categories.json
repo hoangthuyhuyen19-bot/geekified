@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "gadget-reviews",
+    "name": "Gadget Reviews",
+    "keywords": [
+      "best gadget reviews",
+      "gadget reviews review",
+      "gadget reviews buying guide",
+      "top rated gadget reviews",
+      "how to choose gadget reviews"
+    ]
+  },
+  {
+    "slug": "phone-guides",
+    "name": "Phone Guides",
+    "keywords": [
+      "best phone guides",
+      "phone guides review",
+      "phone guides buying guide",
+      "top rated phone guides",
+      "how to choose phone guides"
+    ]
+  },
+  {
+    "slug": "tips-tricks",
+    "name": "Tips & Tricks",
+    "keywords": [
+      "best tips & tricks",
+      "tips & tricks review",
+      "tips & tricks buying guide",
+      "top rated tips & tricks",
+      "how to choose tips & tricks"
+    ]
+  }
+]
