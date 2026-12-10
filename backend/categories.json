@@ -32,5 +32,27 @@
       "cloud storage tips",
       "wifi optimization tips"
     ]
+  },
+  {
+    "slug": "wearable-reviews",
+    "name": "Wearable Reviews",
+    "keywords": [
+      "best budget smartwatch",
+      "fitness band review",
+      "smartwatch comparison",
+      "wearable tech review",
+      "sleep tracker review"
+    ]
+  },
+  {
+    "slug": "privacy-tips",
+    "name": "Privacy & Security Tips",
+    "keywords": [
+      "phone privacy settings",
+      "app permissions guide",
+      "two factor authentication guide",
+      "secure password manager",
+      "stop apps tracking you"
+    ]
   }
 ]

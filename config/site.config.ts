@@ -32,6 +32,18 @@ export const siteConfig: SiteConfig = {
       slug: 'tips-tricks',
       description: 'Tips & Tricks articles and buying advice',
     },
+    {
+      id: 'category-4',
+      name: 'Wearable Reviews',
+      slug: 'wearable-reviews',
+      description: 'Wearable Reviews articles and buying advice',
+    },
+    {
+      id: 'category-5',
+      name: 'Privacy & Security Tips',
+      slug: 'privacy-tips',
+      description: 'Privacy & Security Tips articles and buying advice',
+    },
   ],
 };
 
