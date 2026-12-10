@@ -1,36 +1,38 @@
 [
   {
-    "slug": "example-review-premium-product-x",
-    "title": "Example Review: Premium Product X Hands-On Test",
-    "date": "2026-01-15",
-    "category": "reviews",
+    "slug": "best-budget-android-phones-2026",
+    "title": "Best Budget Android Phones Worth Buying in 2026",
+    "date": "2026-12-08",
+    "category": "gadget-reviews",
     "tags": [
+      "android",
+      "budget phones",
       "review",
-      "example",
-      "template"
+      "smartphones"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A complete example review article demonstrating the template's frontmatter fields, rating badge, price display and pinned carousel placement.",
-    "content": "# Example Review: Premium Product X Hands-On Test\n\nThis is a **pinned example article**. Articles with `pinned: true` appear in the homepage hero carousel first. Copy this file, change the frontmatter values, and you have a new published article.\n\n## Why Trust Our Reviews\n\nOur testing process covers four dimensions:\n\n- **Performance** — lab-tested under standardized conditions\n- **Build quality** — 30-day continuous use assessment\n- **Value** — compared against 5 competitors in the same price bracket\n- **Support** — warranty and after-sales responsiveness\n\n> Tip: blockquotes, tables, and lists are all styled by the built-in typography system.\n\n## Spec Comparison\n\n| Parameter | Product X | Competitor A | Competitor B |\n|-----------|-----------|--------------|--------------|\n| Weight | 1.2 kg | 1.4 kg | 0.9 kg |\n| Battery life | 12 h | 10 h | 8 h |\n| Warranty | 2 years | 1 year | 2 years |\n| Price | $299 | $349 | $259 |\n\n## Who Should Buy It\n\n**Recommended for:** enthusiasts who need top-tier performance and don't mind paying a premium.\n\n**Skip it if:** you only use it occasionally — Competitor B offers 80% of the performance at a lower price.\n\n## Verdict\n\nProduct X earns its price with excellent performance and a two-year warranty. [Check current price here](https://example.com/affiliate-link) — this is where your affiliate link goes.\n\n*Rating: 4.7/5 — update the `rating` field in frontmatter to change the star badge.*",
-    "rating": 4.7,
-    "price": "$299",
+    "author": "Geekified Crew",
+    "featuredImage": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxzbWFydHBob25lJTIwZ2FkZ2V0c3xlbnwwfDB8fHwxNzk2OTE3MzUwfDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "The sub-£300/$300 Android field is stronger than ever — if you know which corners the good phones cut and which ones they don't. Our current picks by use case.",
+    "content": "# Best Budget Android Phones Worth Buying in 2026\n\nThe £200–300 bracket stopped being \"compromised\" around three years ago. The good phones here now cut the *right* corners — here's how to tell them from the ones that don't.\n\n## What Budget Phones Got Right\n\n- **Displays:** 120Hz panels at this price are standard now — genuinely flagship-feeling\n- **Batteries:** 5,000mAh+ is normal; mid-range chips sip power; two-day battery is common\n- **Build:** Gorilla Glass and IP ratings, at least splash resistance, on the decent ones\n\n## What They Still Cut (and Which Cuts Hurt)\n\n| Corner cut | Acceptable? |\n|---|---|\n| Plastic frame | Yes — modern plastic survives drops better |\n| Slower charging | Yes, if battery is big |\n| Weak camera processing | **Painful** — the #1 real-world complaint |\n| Short software support | **Dealbreaker** — check before buying |\n| 64GB storage | **No** — apps and updates will crush it |\n\nThe two non-negotiables: **128GB minimum storage** and **at least 3 years of OS updates** (4+ is where the class leaders are).\n\n## Our Picks by Use Case\n\n**Best all-rounder:** the current Pixel a-series — mid-tier chip, but camera processing and update commitment embarrass phones costing twice as much.\n\n**Best battery + durability:** the Samsung A-series workhorse — boring software, but it survives years of abuse and resale value holds.\n\n**Best for gaming on a budget:** the gaming-focused brands — they trade camera quality for a faster chip and better cooling. Right trade if your camera use is \"document the dog.\"\n\n**Best software experience:** Nothing and the cleaner Android skins — fast, light, and personality without the bloat.\n\n## The Test We Run\n\nTwo weeks on one phone as the *only* phone. Budget phones pass the spec sheet and fail the commute: weak speakers, dim screens in sunlight, cameras that miss moving subjects. The picks above survived real days.\n\nFull model-by-model teardowns with battery benchmarks are landing soon. Meanwhile: storage, updates, camera. Everything else at this price is negotiable.\n\n---\n\n*Cover photo: Photo by William Hook on Unsplash*",
+    "rating": 4.4,
+    "price": "from £199",
     "pinned": true
   },
   {
-    "slug": "example-buying-guide-first-product",
-    "title": "Example Buying Guide: How to Choose Your First Product",
-    "date": "2026-01-16",
-    "category": "guides",
+    "slug": "iphone-battery-settings-that-help",
+    "title": "iPhone Battery Life: 12 Settings That Actually Help",
+    "date": "2026-12-09",
+    "category": "phone-guides",
     "tags": [
-      "buying-guide",
-      "beginner",
-      "example"
+      "iphone",
+      "battery",
+      "ios",
+      "tips"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A walkthrough of a standard buying guide structure: needs analysis, budget tiers, feature checklist, and final recommendations.",
-    "content": "# Example Buying Guide: How to Choose Your First Product\n\nBuying guides target readers early in the purchase funnel. A proven structure:\n\n## 1. Define Your Needs\n\nAnswer three questions before comparing anything:\n\n1. **What problem are you solving?** Write it down in one sentence.\n2. **How often will you use it?** Daily use justifies a higher budget.\n3. **What's your hard budget cap?** Include accessories and consumables.\n\n## 2. Know the Three Price Tiers\n\n- **Budget ($50–100):** reliable basics, fewer convenience features\n- **Mid-range ($100–300):** best value for most buyers\n- **Premium ($300+):** marginal gains, better build and support\n\n## 3. The Feature Checklist\n\nRate each candidate on the features that actually matter to you:\n\n| Feature | Must-have? | Product X | Product Y |\n|---------|-----------|-----------|-----------|\n| Fast charging | Yes | ✅ | ✅ |\n| App control | Nice to have | ✅ | ❌ |\n| Offline mode | Yes | ❌ | ✅ |\n\n## 4. Final Recommendation\n\nGive one clear pick per budget tier, then link to your full reviews:\n\n- Best overall: [Product X review](/article/example-review-premium-product-x)\n- Best budget: your pick here\n- Best premium: your pick here\n\n---\n\nDuplicate this file as a starting point for every new guide.",
+    "author": "Geekified Crew",
+    "featuredImage": "https://images.unsplash.com/photo-1615655406736-b37c4fabf923?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxzbWFydHBob25lJTIwZ2FkZ2V0c3xlbnwwfDB8fHwxNzk2OTE3MzUwfDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "Skip the folklore — these are the settings with measurable battery impact on modern iPhones, roughly ordered by effect, plus the three myths that waste your time.",
+    "content": "# iPhone Battery Life: 12 Settings That Actually Help\n\nMost \"battery saving\" advice is folklore. These settings measurably move the needle, ranked roughly by real impact — start at the top.\n\n## The Big Four (Actually Noticeable)\n\n1. **Screen brightness + Auto-Brightness.** The display is the single biggest consumer. Manual full-brightness vs managed auto is routinely a 20% daily difference.\n2. **5G → 5G Auto / LTE** in weak-signal areas. Radio hunting for signal drains fast. Settings > Mobile > Voice & Data.\n3. **Background App Refresh — off for everything except messaging**. Nobody needs their shopping app refreshing in a lift.\n4. **Always-On Display off** (if your model has it). It's the only \"always\" that costs real battery.\n\n## The Quiet Wins\n\n5. **Mail fetch → Push or manual** for secondary accounts\n6. **Location Services → \"While Using\"** for anything currently set to \"Always\" (check the list — the offenders will surprise you)\n7. **Widgets trimmed** on home + lock screens — live widgets poll constantly\n8. **Wi-Fi + Bluetooth not \"off\" via Control Centre** — that's disconnect, not off; use Settings only if you truly want radios down\n\n## The Screen-Time Habits\n\n9. Dark Mode (on OLED models — real savings at low brightness)\n10. Lower the auto-lock to 30 seconds\n11. **Optimised Battery Charging ON** — protects long-term capacity, which is the real battery story\n12. Check **Settings > Battery** for the one app eating 30% in background — there usually is one, and it's never who you suspect\n\n## The Myths to Stop Doing\n\n- **Closing background apps** — iOS suspends them; force-quitting costs more battery than it saves\n- **Disabling Bluetooth/Wi-Fi constantly** — reconnecting burns more than idle\n- **Draining to 0% \"to calibrate\"** — modern lithium cells hate it; 20-80% is the kind zone\n\n## When It's Not Settings\n\nIf Battery Health shows below ~80% maximum capacity, no setting fixes physics — a replacement battery is the honest answer and transforms the phone.\n\nTwo weeks with these twelve and the power bank stops leaving the house. That's the whole test.\n\n---\n\n*Cover photo: Photo by Onur Binay on Unsplash*",
     "pinned": false
   }
 ]
