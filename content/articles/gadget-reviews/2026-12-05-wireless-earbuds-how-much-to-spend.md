@@ -8,7 +8,7 @@ date: "2026-12-05"
 tags: ["earbuds", "audio", "review", "budget"]
 rating: 4.1
 price: "from £25"
-featuredImage: "https://images.unsplash.com/photo-1510519138101-570d1dca3d66?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwzfHx0ZWNoJTIwZ2FkZ2V0cyUyMGRlc2t8ZW58MHwwfHx8MTc5NjkxODg3OHww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/gadget-reviews/seed_850ae2739e.jpg"
 ---
 
 # Wireless Earbuds: How Much Do You Need to Spend?

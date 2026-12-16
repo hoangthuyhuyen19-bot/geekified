@@ -8,7 +8,7 @@ date: "2026-12-08"
 tags: ["android", "budget phones", "review", "smartphones"]
 rating: 4.4
 price: "from £199"
-featuredImage: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxzbWFydHBob25lJTIwZ2FkZ2V0c3xlbnwwfDB8fHwxNzk2OTE3MzUwfDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/gadget-reviews/seed_9d6e924350.jpg"
 pinned: true
 ---
 

@@ -7,7 +7,7 @@ author: "Geekified Crew"
 date: "2026-12-03"
 tags: ["smart home", "gadgets", "review"]
 rating: 4.0
-featuredImage: "https://images.unsplash.com/photo-1614624532983-4ce03382d63d?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHx0ZWNoJTIwZ2FkZ2V0cyUyMGRlc2t8ZW58MHwwfHx8MTc5NjkxODg3OHww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/gadget-reviews/seed_007a86769c.jpg"
 ---
 
 # Smart Home Gadgets Worth Your Money (and the Rest)

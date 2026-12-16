@@ -6,7 +6,7 @@ category: "phone-guides"
 author: "Geekified Crew"
 date: "2026-12-09"
 tags: ["iphone", "battery", "ios", "tips"]
-featuredImage: "https://images.unsplash.com/photo-1615655406736-b37c4fabf923?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxzbWFydHBob25lJTIwZ2FkZ2V0c3xlbnwwfDB8fHwxNzk2OTE3MzUwfDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/phone-guides/seed_02562b199a.jpg"
 ---
 
 # iPhone Battery Life: 12 Settings That Actually Help

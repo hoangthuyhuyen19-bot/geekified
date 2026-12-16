@@ -8,7 +8,7 @@ date: "2026-12-01"
 tags: ["smartwatch", "wearables", "budget", "review"]
 rating: 4.1
 price: "from £59"
-featuredImage: "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxzbWFydHdhdGNoJTIwd3Jpc3QlMjB0ZWNofGVufDB8MHx8fDE3OTY5MjE5MDN8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/wearable-reviews/seed_75364589a4.jpg"
 ---
 
 # Best Budget Smartwatches: What £60-150 Buys

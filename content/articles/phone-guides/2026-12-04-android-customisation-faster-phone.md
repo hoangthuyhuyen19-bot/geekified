@@ -6,7 +6,7 @@ category: "phone-guides"
 author: "Geekified Crew"
 date: "2026-12-04"
 tags: ["android", "customisation", "tips", "performance"]
-featuredImage: "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHx0ZWNoJTIwZ2FkZ2V0cyUyMGRlc2t8ZW58MHwwfHx8MTc5NjkxODg3OHww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/phone-guides/seed_6eca760622.jpg"
 ---
 
 # Android Customisation: 10 Settings for a Faster Phone

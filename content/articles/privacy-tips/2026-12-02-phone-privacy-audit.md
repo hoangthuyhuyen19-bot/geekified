@@ -6,7 +6,7 @@ category: "privacy-tips"
 author: "Geekified Crew"
 date: "2026-12-02"
 tags: ["privacy", "security", "settings", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1617043983671-adaadcaa2460?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxzbWFydHdhdGNoJTIwd3Jpc3QlMjB0ZWNofGVufDB8MHx8fDE3OTY5MjE5MDN8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/privacy-tips/seed_5188e513e8.jpg"
 ---
 
 # The 10-Minute Phone Privacy Audit

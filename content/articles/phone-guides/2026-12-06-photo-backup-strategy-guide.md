@@ -6,7 +6,7 @@ category: "phone-guides"
 author: "Geekified Crew"
 date: "2026-12-06"
 tags: ["backup", "photos", "guide", "storage"]
-featuredImage: "https://images.unsplash.com/photo-1468495244123-6c6c332eeece?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHw0fHx0ZWNoJTIwZ2FkZ2V0cyUyMGRlc2t8ZW58MHwwfHx8MTc5NjkxODg3OHww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/phone-guides/seed_7d1275e4fb.jpg"
 ---
 
 # Photo Backup Strategy: Never Lose a Phone's Worth of Memories
