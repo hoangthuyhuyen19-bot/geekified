@@ -106,8 +106,9 @@ export const metadata: Metadata = {
 
   // Verification（TODO: 部署后填入搜索引擎站长验证码）
   verification: {
-    // google: 'your-google-verification-code',
-    // yandex: 'your-yandex-verification-code',
+    other: {
+      'Takeads-verification': '152d751f-5531-418a-9d77-20814d686492',
+    },
   },
 };
 
