@@ -3,6 +3,7 @@ import { Figtree, Space_Grotesk, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import "./typography.css";
 import { SiteFooter } from "@/components/SiteFooter";
+import { GA4 } from "@/components/GA4";
 import { SiteHeader } from "@/components/SiteHeader";
 import { siteConfig } from "@/config/site.config";
 // Cloudflare Web Analytics: 在 CF Dashboard > Web Analytics 获取 token
@@ -123,6 +124,7 @@ export default function RootLayout({
       className={`${inter.variable} ${display.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-brand-bg">
+        <GA4 gaId="G-4VEZ38XPGE" />
         <SiteHeader site={siteConfig} />
         <main className="flex-1">{children}</main>
         <SiteFooter site={siteConfig} />
