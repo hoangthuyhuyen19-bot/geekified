@@ -1,58 +1,66 @@
-[
-  {
-    "slug": "gadget-reviews",
-    "name": "Gadget Reviews",
-    "keywords": [
-      "best budget smartphone",
-      "smartwatch review",
-      "wireless earbuds comparison",
-      "tablet review",
-      "smart home gadget review",
-      "budget tech review"
-    ]
-  },
-  {
-    "slug": "phone-guides",
-    "name": "Phone Guides",
-    "keywords": [
-      "android tips and tricks",
-      "iphone battery guide",
-      "phone photography tips",
-      "android customization guide",
-      "ios hidden features"
-    ]
-  },
-  {
-    "slug": "tips-tricks",
-    "name": "Tips & Tricks",
-    "keywords": [
-      "keyboard shortcuts guide",
-      "app automation tips",
-      "privacy settings guide",
-      "cloud storage tips",
-      "wifi optimization tips"
-    ]
-  },
-  {
-    "slug": "wearable-reviews",
-    "name": "Wearable Reviews",
-    "keywords": [
-      "best budget smartwatch",
-      "fitness band review",
-      "smartwatch comparison",
-      "wearable tech review",
-      "sleep tracker review"
-    ]
-  },
-  {
-    "slug": "privacy-tips",
-    "name": "Privacy & Security Tips",
-    "keywords": [
-      "phone privacy settings",
-      "app permissions guide",
-      "two factor authentication guide",
-      "secure password manager",
-      "stop apps tracking you"
-    ]
-  }
-]
+{
+  "market": "UK",
+  "industry": "gadgets, phones and wearables",
+  "rss_sources": [
+    "https://www.theverge.com/rss/index.xml",
+    "https://www.engadget.com/rss.xml",
+    "https://www.geeky-gadgets.com/feed/"
+  ],
+  "categories": [
+    {
+      "slug": "gadget-reviews",
+      "name": "Gadget Reviews",
+      "keywords": [
+        "gadget honest review",
+        "smart home gadget review",
+        "best budget gadget",
+        "gadget worth the money",
+        "new gadget teardown review"
+      ]
+    },
+    {
+      "slug": "phone-guides",
+      "name": "Phone Buying Guides",
+      "keywords": [
+        "phone buying guide",
+        "best value smartphone",
+        "phone camera comparison guide",
+        "budget vs flagship phone",
+        "phone battery guide"
+      ]
+    },
+    {
+      "slug": "wearable-reviews",
+      "name": "Wearable Reviews",
+      "keywords": [
+        "smartwatch review comparison",
+        "best fitness tracker",
+        "smartwatch worth it",
+        "watchos vs wear comparison",
+        "budget wearable review"
+      ]
+    },
+    {
+      "slug": "best-gadget-picks",
+      "name": "Best Gadget Picks",
+      "keywords": [
+        "best tech under 100",
+        "best gadgets for work",
+        "best travel gadgets",
+        "best smart home picks",
+        "best value audio gadgets"
+      ]
+    },
+    {
+      "slug": "gadget-comparisons",
+      "name": "Head-to-Head",
+      "keywords": [
+        "earbuds vs earbuds comparison",
+        "tablet vs tablet comparison",
+        "android vs device comparison",
+        "gadget brand comparison",
+        "old vs new model comparison"
+      ]
+    }
+  ]
+}

@@ -18,35 +18,34 @@ export const siteConfig: SiteConfig = {
       id: 'category-1',
       name: 'Gadget Reviews',
       slug: 'gadget-reviews',
-      description: 'Gadget Reviews articles and buying advice',
+      description: 'Gadgets tested the way you will actually use them',
     },
     {
       id: 'category-2',
-      name: 'Phone Guides',
+      name: 'Phone Buying Guides',
       slug: 'phone-guides',
-      description: 'Phone Guides articles and buying advice',
+      description: 'Choosing a phone by what matters, not the spec sheet',
     },
     {
       id: 'category-3',
-      name: 'Tips & Tricks',
-      slug: 'tips-tricks',
-      description: 'Tips & Tricks articles and buying advice',
+      name: 'Wearable Reviews',
+      slug: 'wearable-reviews',
+      description: 'Smartwatches and fitness bands compared',
     },
     {
       id: 'category-4',
-      name: 'Wearable Reviews',
-      slug: 'wearable-reviews',
-      description: 'Wearable Reviews articles and buying advice',
+      name: 'Best Gadget Picks',
+      slug: 'best-gadget-picks',
+      description: 'Top gadgets by use case and budget',
     },
     {
       id: 'category-5',
-      name: 'Privacy & Security Tips',
-      slug: 'privacy-tips',
-      description: 'Privacy & Security Tips articles and buying advice',
+      name: 'Head-to-Head',
+      slug: 'gadget-comparisons',
+      description: 'Devices compared spec by spec, price by price',
     },
   ],
 };
-
 
 /** 分类 slug → 展示名（文章卡片/标签等处避免直接显示 slug） */
 export function categoryName(slug: string): string {

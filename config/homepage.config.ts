@@ -23,8 +23,8 @@ export const homepageConfig = {
   },
 
   categoryMapping: {
-    destinations: ["gadget","review"],
-    guides: ["phone","guide","tips"],
+    destinations: ["gadget-review","wearable","comparison","best-gadget"],
+    guides: ["guide","phone"],
   },
 
   autoDetection: {
@@ -34,27 +34,27 @@ export const homepageConfig = {
   },
 
   copy: {
-    heroSubtitle: 'Gadget Reviews & Tech Tips',
-    heroFallbackDescription: 'Gadget reviews and device tips, zero jargon.',
-    heroCtaText: 'Read More',
+    heroSubtitle: 'Trusted Reviews & Honest Verdicts',
+    heroFallbackDescription: 'Independent reviews and comparisons from Geekified.',
+    heroCtaText: 'Read The Review',
 
-    featuredEyebrow: 'Hot',
-    featuredTitle: 'Hot Right Now',
+    featuredEyebrow: "What's Hot",
+    featuredTitle: 'Featured Reviews',
 
-    destinationsEyebrow: 'Tested',
-    destinationsTitle: 'Gadget Reviews',
-    destinationsSubtitle: 'Phones, wearables and everyday tech, compared',
+    destinationsEyebrow: 'Head-to-Head',
+    destinationsTitle: 'Comparisons & Verdicts',
+    destinationsSubtitle: 'Phone Buying Guides tested side by side, priced honestly',
 
-    guidesEyebrow: 'Level Up',
-    guidesTitle: 'Android & iOS Guides',
+    guidesEyebrow: 'Decide',
+    guidesTitle: 'Buying Guides',
 
     latestEyebrow: 'Fresh',
-    latestTitle: 'Latest Tech Tips',
+    latestTitle: 'Latest Reviews & Comparisons',
 
-    emptyStateTitle: 'Rebooting',
-    emptyStateDescription: 'Fresh gadget reviews are installing. Nearly there.',
+    emptyStateTitle: 'Reviews In Progress',
+    emptyStateDescription: 'Our review bench is working on the next batch of comparisons.',
 
-    newsletterTitle: 'Get More From Your Tech',
-    newsletterDescription: 'Reviews and device tips with zero jargon',
+    newsletterTitle: 'Don\'t Buy The Wrong One',
+    newsletterDescription: 'Weekly verdicts, price checks and new comparisons',
   },
 };
