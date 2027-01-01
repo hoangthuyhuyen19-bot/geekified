@@ -1,5 +1,5 @@
 ---
-title: "Smart Home Gadgets Worth Your Money (and the Rest)"
+title: "Smart Home Gadgets Worth Your Money (and the Rest"
 slug: "smart-home-gadgets-worth-it"
 excerpt: "After the hype settles: the smart home devices that earn their app, the ones that create chores, and the security decision people get wrong."
 category: "gadget-reviews"

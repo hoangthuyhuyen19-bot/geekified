@@ -1,5 +1,5 @@
 ---
-title: "Best Budget Android Phones Worth Buying in 2026"
+title: "Best Budget Android Phones Worth Buying"
 slug: "best-budget-android-phones-2026"
 excerpt: "The sub-£300/$300 Android field is stronger than ever — if you know which corners the good phones cut and which ones they don't. Our current picks by use case."
 category: "gadget-reviews"
